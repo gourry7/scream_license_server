@@ -175,6 +175,14 @@
       "lastSeenAt": "2026-09-14T07:39:55.732Z",
       "issueCount": 1,
       "lastSignature": "3d3fa762e326488ce849b44610ff5cc1cf2611818221324162a2b40528b98a7114e69bd152ce93e99b5aa6ceae57d09d64147fc86616b9faca2f3d2188b26b09"
+    },
+    "554a353232350000000000000011140a": {
+      "deviceId": "554a353232350000000000000011140a",
+      "company": "섹텍월드_엘리베이",
+      "firstSeenAt": "2026-09-18T04:11:11.903Z",
+      "lastSeenAt": "2026-09-18T04:11:11.903Z",
+      "issueCount": 1,
+      "lastSignature": "75f0c43e69ec06d734925b9b2d80a22f3469e3aaa6978f142d712ac1e0976bdf12e346be75695bb2041e2df6638efe6ad1ea7090cc4905bcb63dc386b118c627"
     }
   },
   "issues": [
@@ -412,6 +420,11 @@
       "deviceId": "554a51313538000000000000000a1b38",
       "company": "ansimi_test",
       "issuedAt": "2026-09-14T07:39:55.732Z"
+    },
+    {
+      "deviceId": "554a353232350000000000000011140a",
+      "company": "섹텍월드_엘리베이",
+      "issuedAt": "2026-09-18T04:11:11.903Z"
     }
   ],
   "companies": {}
