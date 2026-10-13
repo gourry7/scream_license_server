@@ -183,6 +183,14 @@
       "lastSeenAt": "2026-09-18T04:11:11.903Z",
       "issueCount": 1,
       "lastSignature": "75f0c43e69ec06d734925b9b2d80a22f3469e3aaa6978f142d712ac1e0976bdf12e346be75695bb2041e2df6638efe6ad1ea7090cc4905bcb63dc386b118c627"
+    },
+    "55524b59323230303800000000092f46": {
+      "deviceId": "55524b59323230303800000000092f46",
+      "company": "Unknown",
+      "firstSeenAt": "2026-10-13T07:56:27.067Z",
+      "lastSeenAt": "2026-10-13T07:56:27.067Z",
+      "issueCount": 1,
+      "lastSignature": "d2c2cf9373c3fc665a07db92e1ea9ca7effdde1f4d3daa972dbf0e0e8feb728e57bf07cac4f1f1ac8c84175da766258f6bfe5e807b3f388213ccc5d0e7360fd2"
     }
   },
   "issues": [
@@ -425,6 +433,11 @@
       "deviceId": "554a353232350000000000000011140a",
       "company": "섹텍월드_엘리베이",
       "issuedAt": "2026-09-18T04:11:11.903Z"
+    },
+    {
+      "deviceId": "55524b59323230303800000000092f46",
+      "company": "Unknown",
+      "issuedAt": "2026-10-13T07:56:27.067Z"
     }
   ],
   "companies": {}
