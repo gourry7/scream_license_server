@@ -106,10 +106,10 @@
     },
     "554a353232350000000000000013140f": {
       "deviceId": "554a353232350000000000000013140f",
-      "company": "비상벨",
+      "company": "asungvoce",
       "firstSeenAt": "2026-08-27T04:48:50.457Z",
-      "lastSeenAt": "2026-08-27T04:50:09.358Z",
-      "issueCount": 2,
+      "lastSeenAt": "2026-12-04T01:00:43.942Z",
+      "issueCount": 3,
       "lastSignature": "1859b172867dc7afdcd5a0765786b87ccb47133c8728446908c2a716a643558f1d694b982a2cd7b7d0dc1fe115c26e219d7b581eaf8ae7a8c6724a2203c2f439"
     },
     "554a51313538000000000000000a1c25": {
@@ -451,6 +451,11 @@
       "deviceId": "554a353232350000000000000013131c",
       "company": "asungvoce",
       "issuedAt": "2026-12-04T00:58:43.386Z"
+    },
+    {
+      "deviceId": "554a353232350000000000000013140f",
+      "company": "asungvoce",
+      "issuedAt": "2026-12-04T01:00:43.942Z"
     }
   ],
   "companies": {}
