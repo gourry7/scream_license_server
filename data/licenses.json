@@ -191,6 +191,14 @@
       "lastSeenAt": "2026-10-13T07:56:27.067Z",
       "issueCount": 1,
       "lastSignature": "d2c2cf9373c3fc665a07db92e1ea9ca7effdde1f4d3daa972dbf0e0e8feb728e57bf07cac4f1f1ac8c84175da766258f6bfe5e807b3f388213ccc5d0e7360fd2"
+    },
+    "554a353232350000000000000013131c": {
+      "deviceId": "554a353232350000000000000013131c",
+      "company": "asungvoce",
+      "firstSeenAt": "2026-12-04T00:58:43.386Z",
+      "lastSeenAt": "2026-12-04T00:58:43.386Z",
+      "issueCount": 1,
+      "lastSignature": "df231029889e06d284e5d6b44a927aa0ccd15046a6bd2b19736603711328dcb2029a1959f7cecbbc5e82bd31b167dabdd1eb7e72b3cde16188d27af121b97306"
     }
   },
   "issues": [
@@ -438,6 +446,11 @@
       "deviceId": "55524b59323230303800000000092f46",
       "company": "Unknown",
       "issuedAt": "2026-10-13T07:56:27.067Z"
+    },
+    {
+      "deviceId": "554a353232350000000000000013131c",
+      "company": "asungvoce",
+      "issuedAt": "2026-12-04T00:58:43.386Z"
     }
   ],
   "companies": {}
